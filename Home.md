@@ -75,19 +75,19 @@ BCN is a TRC20 Token and is based on the TRON Blockchain.
 The projects are described below:
 ### BEMCHAIN
 ***BemChain** project is a launchpad project. This project helps new tokens of the **BEM foundation** grow. In this project, the developers receive commission and bonus in **BCN**. 
-[BemChain](https://bemchain.io)
+- [BemChain](https://bemchain.io)
 ### BEMGAMES
 **BEMGames** project is a set of VR games, live games, sportsbooks, and predictions.   More than 11000 games are ready to be played in the project. Another **BEM foundation** project is a payment gateway called BEMPAY. In **Bemgames**, you can charge your account with a BCN token and play the game. Besides, the **payments** are also made with the same method.
-[BemGames](https://bemgames.io)
+- [BemGames](https://bemgames.io)
 ### BEMULATOR
 **Bemulator** is an NFT Market project. The project is designed and built based on **Binance** Smart Chain. You can trade with BNB and **bemt** pro-NFT(s) in this project.
 ### BEMPAY
 **Bempay** is another powerful project that offers numerous services, including a **payment gateway**, wallet, P.O.S machine, BEM CARD machine, customers club, link, chip payment, QR payment, and crypto cheque payment. 
 **BCN** is the network's primary token. Also, the network includes other famous and major currencies by which you can make transactions and trade. 
-https://bempay.io 
+- [BemPay](https://bempay.io) 
 ### BEMPIRE
 **Bempire** project is **BEM's blockchain**. It is a **PoA blockchain**. Some of its advantages include high transaction speed and significantly low cost. The blockchain was developed to support high transaction smart contracts as a fundamental solution. In addition to that, infinite validators of the blockchain have enhanced this PoA blockchain. 
-[BemScan](https://bemscan.io) 
+- [BemScan](https://bemscan.io) 
 ### BEMEX
 **Bemex**project is a decentralized exchange. It's a multi-chain and order book exchange that features margin trade, liquidity pool lending, and farm.  
 The exchange uses **BCN** as the base currency. And if you use BCN in your transactions, you get a fee discount.  

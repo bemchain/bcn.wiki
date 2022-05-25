@@ -1,4 +1,4 @@
-![bemchain](https://bemchain.io/static/media/logo-dark.39fcfdb4cae4e3bc82c8.png) 
+# BCN ![bcnlogo](https://user-images.githubusercontent.com/102432160/168091169-8ed64b48-73c2-46b4-9436-e8362c6a785a.jpg) 
 ## Introduction
 This paper presents **BCN token** information, including the purpose, use cases, technical specifications, and future plans. 
 After studying this whitepaper, you acquire comprehensive knowledge about BCN and a better understanding of why it was built. Also, you can enjoy a wiser investment. 
